@@ -1,0 +1,44 @@
+# Environment & Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Model Checkpoints (large files)
+models/*.pth
+models/*.pt
+
+# Data (downloaded from Kaggle)
+data/
+
+# Output reports
+output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temp files
+.pip_tmp/
+error.log
